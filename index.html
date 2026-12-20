@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEVPATH — разработка и управление программным обеспечением</title>
+<style>
+:root{--bg:#101827;--panel:#192638;--text:#edf3fa;--muted:#b2bfce;--accent:#56c7d9;--line:#304258}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#101827f2;border-bottom:1px solid var(--line);padding:15px 6%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:800;letter-spacing:1px;color:var(--accent)}nav{display:flex;gap:16px;flex-wrap:wrap}nav a{font-size:13px;color:var(--muted);text-decoration:none}nav a:hover{color:white}
+main{max-width:1080px;margin:auto;padding:30px 22px}.hero{padding:48px 30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(130deg,#203b53,#152235)}
+.kicker{color:var(--accent);font-weight:bold;text-transform:uppercase;letter-spacing:1.4px;font-size:12px}h1{font-size:clamp(30px,5vw,49px);line-height:1.12;margin:12px 0}h2{font-size:27px;margin:42px 0 14px}h3{margin:0 0 8px}p{color:var(--muted);margin:7px 0}.hero p{max-width:760px;font-size:17px}
+.btn{display:inline-block;background:var(--accent);color:#08202a;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:bold;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:12px}.num{color:var(--accent);font-weight:bold;font-size:13px}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.flow div{background:#1b3044;border:1px solid var(--line);border-radius:10px;padding:14px;text-align:center}.flow b{color:var(--accent)}
+ul{color:var(--muted);padding-left:20px}.resources a{color:var(--accent)}button{border:1px solid var(--line);background:#263b51;color:white;padding:10px 13px;border-radius:7px;margin:5px;cursor:pointer}button:hover{border-color:var(--accent)}button:disabled{opacity:.6;cursor:default}
+#result{color:var(--accent);font-weight:bold;margin-top:10px}.note{border-left:3px solid var(--accent);padding:12px 16px;background:#17283a;border-radius:5px;color:var(--muted)}
+footer{text-align:center;border-top:1px solid var(--line);padding:24px;color:var(--muted);font-size:13px}
+@media(max-width:700px){header{align-items:flex-start;gap:10px;flex-direction:column}nav{gap:10px}.hero{padding:32px 20px}}
+</style></head>
+<body>
+<header><div class="logo">DEVPATH</div><nav>
+<a href="#profession">Профессия</a><a href="#development">Разработка</a><a href="#management">Управление</a><a href="#team">Команда</a><a href="#quiz">Тест</a>
+</nav></header>
+<main>
+<section class="hero"><div class="kicker">Учебный веб-проект</div>
+<h1>Профессия программист: разработка и управление программным обеспечением</h1>
+<p>DEVPATH — небольшой путеводитель по созданию программных продуктов. Здесь можно узнать, как появляется программа, кто участвует в её разработке и как организуют работу над проектом.</p>
+<a class="btn" href="#profession">Изучить тему</a></section>
+
+<section id="profession"><h2>Кто такой программист?</h2>
+<p>Программист — специалист, который создаёт, проверяет, развивает и поддерживает программное обеспечение. Он не только пишет код, но и разбирается в задаче, выбирает подходящее решение, исправляет ошибки и взаимодействует с другими участниками проекта.</p>
+<div class="grid">
+<div class="card"><span class="num">01 · Анализ</span><h3>Понять задачу</h3><p>Выяснить, для кого создаётся программа и какую проблему она должна решить.</p></div>
+<div class="card"><span class="num">02 · Разработка</span><h3>Создать решение</h3><p>Продумать структуру и написать код, который выполняет нужные функции.</p></div>
+<div class="card"><span class="num">03 · Поддержка</span><h3>Улучшать продукт</h3><p>Проверять работу, исправлять ошибки и добавлять возможности.</p></div></div></section>
+
+<section id="development"><h2>Как разрабатывают программное обеспечение?</h2>
+<p>Разработка ПО — последовательная работа, в которой идея постепенно превращается в готовый продукт.</p>
+<div class="flow">
+<div><b>1. Идея</b><p>Определение проблемы</p></div><div><b>2. Требования</b><p>Что должна делать программа</p></div><div><b>3. Проектирование</b><p>Структура и интерфейс</p></div><div><b>4. Код</b><p>Реализация функций</p></div><div><b>5. Тестирование</b><p>Поиск и исправление ошибок</p></div><div><b>6. Выпуск</b><p>Передача пользователям</p></div>
+</div>
+<h3 style="margin-top:20px">Что входит в разработку?</h3>
+<div class="grid">
+<div class="card"><h3>Frontend</h3><p>Видимая часть сайта или приложения: кнопки, меню, формы и оформление.</p></div>
+<div class="card"><h3>Backend</h3><p>Внутренняя логика, обработка запросов и работа с данными.</p></div>
+<div class="card"><h3>Тестирование (QA)</h3><p>Проверка функций и поиск проблем до и после выпуска продукта.</p></div>
+</div></section>
+
+<section id="management"><h2>Управление разработкой ПО</h2>
+<p>Управление помогает организовать работу так, чтобы команда понимала цель, задачи, сроки и ожидаемое качество продукта.</p>
+<div class="grid">
+<div class="card"><h3>Планирование</h3><p>Определение этапов, сроков и необходимых ресурсов.</p></div>
+<div class="card"><h3>Распределение задач</h3><p>Каждый участник понимает, за какую часть работы отвечает.</p></div>
+<div class="card"><h3>Контроль процесса</h3><p>Команда отслеживает прогресс, обсуждает трудности и меняет план при необходимости.</p></div>
+<div class="card"><h3>Контроль качества</h3><p>Проверяется, соответствует ли результат требованиям и удобно ли им пользоваться.</p></div>
+</div>
+<div class="note" style="margin-top:16px">Управление проектом — это не просто контроль сотрудников. Это согласование целей, задач, сроков, ресурсов и качества на протяжении всей разработки.</div>
+</section>
+
+<section id="team"><h2>Кто работает над программным продуктом?</h2><div class="grid">
+<div class="card"><h3>Программист</h3><p>Пишет и поддерживает программный код.</p></div>
+<div class="card"><h3>Аналитик</h3><p>Помогает определить требования и потребности пользователей.</p></div>
+<div class="card"><h3>Дизайнер</h3><p>Продумывает внешний вид и удобство интерфейса.</p></div>
+<div class="card"><h3>Тестировщик</h3><p>Проверяет продукт и сообщает о найденных ошибках.</p></div>
+<div class="card"><h3>Менеджер проекта</h3><p>Помогает планировать работу и координировать участников.</p></div>
+</div></section>
+
+<section><h2>Какие навыки важны?</h2><div class="grid">
+<div class="card"><h3>Технические</h3><p>Основы языков программирования, алгоритмы, базы данных, инструменты разработки и тестирования.</p></div>
+<div class="card"><h3>Организационные</h3><p>Планирование времени, постановка задач, оценка приоритетов и ответственность.</p></div>
+<div class="card"><h3>Коммуникация</h3><p>Умение задавать вопросы, объяснять решения и работать в команде.</p></div>
+<div class="card"><h3>Обучение</h3><p>Готовность осваивать новые технологии и разбираться в ошибках.</p></div>
+</div></section>
+
+<section class="resources"><h2>Где изучать тему дальше?</h2><div class="grid">
+<div class="card"><h3>MDN Web Docs</h3><p>Материалы по HTML, CSS и JavaScript.</p><a href="https://developer.mozilla.org/ru/" target="_blank" rel="noopener">Открыть ресурс</a></div>
+<div class="card"><h3>GitHub Skills</h3><p>Практика работы с GitHub и совместной разработкой.</p><a href="https://skills.github.com/" target="_blank" rel="noopener">Открыть ресурс</a></div>
+<div class="card"><h3>Atlassian — Agile</h3><p>Объяснение гибких подходов к управлению проектами.</p><a href="https://www.atlassian.com/agile" target="_blank" rel="noopener">Открыть ресурс</a></div>
+<div class="card"><h3>Scrum Guide</h3><p>Официальное руководство по Scrum.</p><a href="https://scrumguides.org/" target="_blank" rel="noopener">Открыть ресурс</a></div>
+</div></section>
+
+<section id="quiz"><h2>Мини-викторина</h2><div class="card"><p id="question">Какой этап обычно помогает определить, что именно должна делать программа?</p><div id="answers"></div><div id="result"></div><button onclick="nextQuestion()">Следующий вопрос</button></div></section>
+<section><h2>Вывод</h2><p>Создание программного обеспечения включает анализ, проектирование, программирование, тестирование и поддержку. Чтобы получить качественный продукт, важно не только написать код, но и правильно организовать работу команды. DEVPATH знакомит с этими этапами и основными ролями в разработке.</p></section>
+</main><footer>DEVPATH · Учебный проект о разработке и управлении программным обеспечением</footer>
+<script>
+const questions=[
+{q:"Какой этап помогает определить, что должна делать программа?",a:["Сбор требований","Реклама продукта","Покупка компьютеров"],c:0},
+{q:"За что в основном отвечает frontend-разработка?",a:["За серверную инфраструктуру","За видимую часть интерфейса","За бухгалтерию"],c:1},
+{q:"Зачем проводят тестирование?",a:["Чтобы найти ошибки и проверить качество","Чтобы заменить планирование","Чтобы убрать документацию"],c:0},
+{q:"Что относится к управлению разработкой?",a:["Распределение задач и контроль сроков","Только выбор цвета сайта","Только написание кода"],c:0},
+{q:"Кто помогает координировать работу участников проекта?",a:["Менеджер проекта","Пользователь сайта","Случайный посетитель"],c:0}
+];let current=0,answered=false;
+function showQuestion(){answered=false;let q=questions[current];document.getElementById("question").textContent=q.q;document.getElementById("answers").innerHTML=q.a.map((a,i)=>`<button onclick="answer(${i})">${a}</button>`).join("");document.getElementById("result").textContent=""}
+function answer(i){if(answered)return;answered=true;document.querySelectorAll("#answers button").forEach((b,j)=>b.disabled=true);document.getElementById("result").textContent=i===questions[current].c?"Верно!":"Не совсем. Правильный ответ: "+questions[current].a[questions[current].c]}
+function nextQuestion(){current=(current+1)%questions.length;showQuestion()}showQuestion();
+</script></body></html>
